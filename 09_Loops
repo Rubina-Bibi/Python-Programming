@@ -1,0 +1,26 @@
+#Print Number 0 to 5
+for x in range(6):
+ print(x)
+
+
+#Print Each Letter of Your Name
+for x in "Rubina Ali":
+  print(x)
+
+#Print a Word Five Times
+for x in range(5):
+  print("Hello")
+
+
+#Sum of Numbers 1 To 5
+sum = 0
+for x in range(1,6):
+  sum = sum+x
+print(sum)
+
+
+#print Even Numbers in For Loop Using Python
+val = 1
+for x in range(1, 20):
+  if x % 2 == 0:
+    print(x)

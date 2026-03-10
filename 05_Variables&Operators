@@ -1,0 +1,38 @@
+# 1-Data Types, Variables & Operators
+# •	Perform the following:
+# 1.	Create two integer variables and perform: addition, subtraction, multiplication, division, modulus.
+# 2.	Create two float variables and perform the same operations.
+# 3.	Perform string concatenation and string repetition using operators.
+
+#Create two float variables and perform the same operations. 
+     # Float variables
+x = 5.5
+y = 2.0
+
+# Same operations for floats
+print(x + y)		      # Addition	
+print(x - y)		# Subtraction
+print(x * y)		# Multiplication
+print(x / y)		# Division
+print(x % y)		# Modulus
+
+# Integer variables
+
+a = 10
+b = 3
+
+# Perform arithmetic operations
+print(a + b)   # Addition
+print(a - b)   # Subtraction
+print(a * b)   # Multiplication
+print(a / b)   # Division
+print(a % b)   # Modulus 
+
+#Perform string concatenation and string repetition using operators.
+# String operations
+text1 = "Hello"
+text2 = "World"
+# Concatenation (Join)
+print(text1 + " " + text2) 
+# Repetition  
+print(text1 * 3)             

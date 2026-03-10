@@ -1,0 +1,20 @@
+# Building Q/A Function + Task Practice
+# •	Create a function calculate_area() that takes length and width and returns the area of a rectangle.
+# •	Call the function with different values and print the results.
+# Function to calculate area of a rectangle
+def calculate_area(length, width):
+# Formula: Area = length × width
+ area = length * width
+ return area
+
+# Call the function with given numbers
+print("Area 1:", calculate_area(5, 3))
+print("Area 2:", calculate_area(10, 4))
+
+# Take input from the user
+length = float(input("Enter length: "))
+width = float(input("Enter width: "))
+
+# Show the result
+print("Your rectangle area is:", calculate_area(length, width))
+

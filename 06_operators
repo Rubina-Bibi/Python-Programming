@@ -1,0 +1,35 @@
+# Python Operators
+# •	Write a program to demonstrate:
+# 1.	Arithmetic operators: +, -, *, /, %, //, **
+# 2.	Comparison operators: ==, !=, <, >, <=, >=
+# 3.	Logical operators: and, or, not
+# •	Add comments explaining each operation.
+
+#Variables:
+a = 8
+b = 5
+
+# Arithmetic operators
+print("Addition:", a + b)
+print("Subtraction:", a - b)
+print("Multiplication:", a * b)
+print("Division:", a / b)
+print("Modulus:", a % b)
+print("Floor Division:", a // b)
+print("Power:", a ** b)
+
+# Comparison operators
+print("\nEqual to:", a == b)
+print("Not equal:", a != b)
+print("Greater than:", a > b)
+print("Less than:", a < b)
+print("Greater or equal:", a >= b)
+print("Less or equal:", a <= b)
+
+# Logical operators
+x = True
+y = False
+
+print("\nAND:", x and y)
+print("OR:", x or y)
+print("NOT:", not x)

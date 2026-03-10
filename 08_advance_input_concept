@@ -1,0 +1,13 @@
+# Python Advance Concepts – Inputs
+# •	Write a program to take user input: name, age, and GPA.
+# •	Display the message:
+# "Hello [name], your age is [age] and your GPA is [GPA]"
+# •	Take a screenshot of the output.
+
+# Take input from user
+name = input("Enter your name: ")
+age = input("Enter your age: ")
+gpa = input("Enter your GPA: ")
+
+# Display message
+print("Hello", name, ", your age is", age, "and your GPA is", gpa)
